@@ -2,7 +2,7 @@ from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, ContextTypes, filters
 import matplotlib.pyplot as plt
 
-TOKEN = "BOT_TOKEN
+TOKEN = "8435954495:AAFW24MjhLb5UFlDTxhVLw2Mfkllyjg85AM"
 
 # ---- /start ----
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
